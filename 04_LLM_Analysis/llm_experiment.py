@@ -17,7 +17,7 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 # ---------- DeepSeek 客户端 ----------
 client = OpenAI(
     #api_key=os.environ.get("DEEPSEEK_API_KEY"),
-    api_key="sk-07e5c38567bd41cb9e4cc4b8ab2ce066",
+    api_key="",
     base_url="https://api.deepseek.com",
 )
 
