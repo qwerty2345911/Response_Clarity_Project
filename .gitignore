@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.safetensors
+*.bin
+04_LLM_Analysis/inputs/
+04_LLM_Analysis/merged/
+04_LLM_Analysis/llm_outputs/
