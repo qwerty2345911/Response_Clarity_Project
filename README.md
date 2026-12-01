@@ -194,4 +194,12 @@ The baseline model checkpoints can be retrieved from the corresponding Kaggle no
 | XLNet-base-cased | `xlnet-base-task2-qevasion` |
 | Baseline comparison | [Kaggle Notebook](https://www.kaggle.com/code/wuhuilan0819/task2-baseline-comparison) |
 
-For additional implementation details, refer to the README and handover documents inside each module.
+
+## 7. Project Contributions
+
+| Member | Responsibility | Main Contributions |
+|:---:|---|---|
+| Zhao Ziyu | Dataset & Evaluation | Dataset preparation, label taxonomy, data preprocessing, evaluation metrics, and experimental setup. |
+| Wu Huilan | Individual Baselines | Implementation and training of the three baseline models (RoBERTa, DeBERTa, and XLNet), including training configurations and baseline performance evaluation. |
+| Liu Xiatong | Ensemble & Calibration | Implementation and evaluation of ensemble methods, including Hard Voting, Soft Voting, Temperature Scaling, and model ablation experiments. |
+| Sun Jiahui | LLM & Analysis | LLM-based experiments, LLM-assisted classification, error analysis, and computational efficiency analysis. |
